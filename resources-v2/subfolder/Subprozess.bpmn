@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_06iyysv" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.53.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.10.0">
+  <bpmn:process id="Process_15z0k1v" name="Subprozess" isExecutable="true">
+    <bpmn:startEvent id="StartEvent_1" name="SubStart">
+      <bpmn:outgoing>Flow_1e79saf</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Activity_0ezka7k" name="SubTask1">
+      <bpmn:incoming>Flow_1e79saf</bpmn:incoming>
+      <bpmn:outgoing>Flow_1hhbbub</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:sequenceFlow id="Flow_1e79saf" sourceRef="StartEvent_1" targetRef="Activity_0ezka7k" />
+    <bpmn:sequenceFlow id="Flow_1hhbbub" sourceRef="Activity_0ezka7k" targetRef="Event_14ux4le" />
+    <bpmn:endEvent id="Event_14ux4le" name="SubEnde">
+      <bpmn:extensionElements>
+        <zeebe:taskDefinition type="endjob" />
+      </bpmn:extensionElements>
+      <bpmn:incoming>Flow_1hhbbub</bpmn:incoming>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_0tde5og" />
+    </bpmn:endEvent>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_15z0k1v">
+      <bpmndi:BPMNShape id="StartEvent_1_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="182" y="102" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="179" y="145" width="43" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Activity_0ezka7k_di" bpmnElement="Activity_0ezka7k">
+        <dc:Bounds x="270" y="80" width="100" height="80" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_0xmj8ny_di" bpmnElement="Event_14ux4le">
+        <dc:Bounds x="422" y="102" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="417" y="145" width="46" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1e79saf_di" bpmnElement="Flow_1e79saf">
+        <di:waypoint x="218" y="120" />
+        <di:waypoint x="270" y="120" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1hhbbub_di" bpmnElement="Flow_1hhbbub">
+        <di:waypoint x="370" y="120" />
+        <di:waypoint x="422" y="120" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

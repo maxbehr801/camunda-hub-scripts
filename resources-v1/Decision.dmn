@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1ifgyx7" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" exporter="Camunda Modeler" exporterVersion="5.53.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.10.0">
+  <decision id="Decision_1li2b93" name="Decision 1">
+    <variable id="Variable_1" name="Decision 1" typeRef="Any" />
+    <decisionTable id="DecisionTable_1bn05kk">
+      <input id="Input_1" label="Input">
+        <inputExpression id="InputExpression_1" typeRef="string">
+          <text>input</text>
+        </inputExpression>
+      </input>
+      <output id="Output_1" label="Output" name="output" typeRef="string" />
+      <rule id="DecisionRule_1ghdpr7">
+        <inputEntry id="UnaryTests_1szfwse">
+          <text>"eins"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0n5yvsm">
+          <text>"one"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_06nttle">
+        <inputEntry id="UnaryTests_17x4xfv">
+          <text>"zwei"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0nh3f96">
+          <text>"two"</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram>
+      <dmndi:DMNShape id="Decision_1li2b93_di" dmnElementRef="Decision_1li2b93">
+        <dc:Bounds height="80" width="180" x="160" y="100" />
+      </dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "text": "# Text",
+      "type": "text",
+      "layout": {
+        "row": "Row_0lfqss9",
+        "columns": null
+      },
+      "id": "Field_10hz2ld"
+    },
+    {
+      "label": "Text area",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0s9t2l1",
+        "columns": null
+      },
+      "id": "Field_006yla9",
+      "key": "textarea_lx8v3",
+      "defaultValue": "Hier steht ihr Text..."
+    }
+  ],
+  "type": "default",
+  "id": "Form_0yp3awb",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.53.0"
+  },
+  "schemaVersion": 19
+}
